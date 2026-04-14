@@ -56,6 +56,10 @@ All primitives tested against official RFC test vectors:
 - X25519: RFC 7748 §6.1
 - Ed25519: RFC 8032 §7.1
 
+## Static compilation
+
+Parts of this package are intended to be friendly to `StaticCompiler.jl`, and the repo includes a small static-compilation experiment under `static_test/`.
+
 ## Status
 
 This is a reference implementation. For production use, consider:
